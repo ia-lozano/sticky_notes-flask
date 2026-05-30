@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="container-sm">
+    <h3 class="text-center mt-3 mb-3">{% block title %}Edit{% endblock %}</h3>
+    <form action="" method="post">
+        <div class="form-group">
+            <label for="title">Title</label>
+            <input type="text" class="form-control" id="title" name="title" value="{{ sticky_note.title }}" required>
+        </div>
+        <div class="form-group">
+            <label for="note">Note</label>
+            <textarea class="form-control" id="note" name="note" rows="3">{{ sticky_note.note }}</textarea>
+        </div>
+        <br>
+        <div class="text-center">
+            <input type="submit" class="btn btn-primary" value="Post">
+            <a href="{{ url_for('notes.index') }}" class="btn btn-secundary btn-sm">Cancel</a>
+        </div>
+    </form>
+</section>
+{% endblock %}

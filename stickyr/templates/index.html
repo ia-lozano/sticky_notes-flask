@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="container-fluid justify-content-center align-items-center">
+    <div class="text-center p-5 rounded shadow bg-light">
+        <h1>Welcome to Sticky Notes App</h1>
+    <div class="mt-5">
+        <a href="{{ url_for('notes.index') }}" class="btn btn-success btn-lg">
+            View Your Notes
+        </a>
+    </div>
+    <div class=mt-4>
+        <a href="{{ url_for('notes.create') }}" class="btn btn-warning btn-lg">
+            Create Note
+        </a>
+    </div>
+    </div>
+</div>
+
+{% endblock %}
